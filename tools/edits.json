@@ -1,0 +1,17 @@
+{
+  "l0088": {"quote": "we started out as like a sort of traditional venture-backed startup in 2011"},
+  "p0039": {"working_on_it_detail": "says Amplitude is still working on it"},
+  "p0046": {"working_on_it_detail": "suggests it to listeners as an opportunity"},
+  "p0048": {"working_on_it_detail": "says Gibson handles design, migrations and query optimization"},
+  "p0055": {"working_on_it_detail": "says the team at Cluely is still deciding how to handle it"},
+  "p0060": {"working_on_it_detail": "says Lindy offers a clear-context step for now"},
+  "p0061": {"working_on_it": "speaker's own company or product", "working_on_it_detail": "says reducing that dependence is a target at Kameleoon"},
+  "p0069": {"working_on_it_detail": "says Warp is trying subscription plus usage overages"},
+  "p0073": {"working_on_it_detail": "says Cursor and Claude Code can do it today, for engineers"},
+  "p0107": {"working_on_it_detail": "says the team tried one product and is still looking"},
+  "p0112": {"working_on_it_detail": "says the platform has a framework for it"},
+  "q0016": {"working_on_it_detail": "says the team tried a first version and plans to ship it once this is figured out"},
+  "q0046": {"working_on_it_detail": "says the team is building a prototype-to-Cursor-to-GitHub pipeline"},
+  "q0054": {"working_on_it_detail": "invites someone to build more libraries beyond shadcn"},
+  "q0056": {"working_on_it": "speaker's own company or product", "working_on_it_detail": "says Webflow updates that part of a site automatically"}
+}
